@@ -43,9 +43,7 @@ These examples compare tightly cropped source-paper regions with corresponding o
 
 $$
 \begin{aligned}
-\overline{\boldsymbol{A}} &= \exp(\Delta\boldsymbol{A}) \\
-\overline{\boldsymbol{B}} &= (\Delta\boldsymbol{A})^{-1} \\
-&\quad \left(\exp(\Delta\boldsymbol{A}) - \boldsymbol{I}\right)\cdot\Delta\boldsymbol{B}
+\overline{\boldsymbol{A}} &= \exp(\Delta\boldsymbol{A}) &  \overline{\boldsymbol{B}} &= (\Delta\boldsymbol{A})^{-1} \left(\exp(\Delta\boldsymbol{A}) - \boldsymbol{I}\right)\cdot\Delta\boldsymbol{B}
 \end{aligned}
 $$
 
