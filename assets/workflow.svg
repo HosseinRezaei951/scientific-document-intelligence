@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#172b4d"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#35c6a5"/><stop offset="1" stop-color="#64a5ff"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity=".24"/></filter>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <circle cx="1080" cy="55" r="150" fill="#4c80d9" opacity=".08"/><circle cx="105" cy="330" r="175" fill="#2fc7a2" opacity=".07"/>
+  <text x="56" y="64" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" fill="#eaf2ff">SCIENTIFIC DOCUMENT INTELLIGENCE</text>
+  <text x="56" y="102" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" fill="#aebfd8">A local workflow for turning research PDFs into usable content</text>
+  <g filter="url(#shadow)">
+    <rect x="58" y="145" width="235" height="156" rx="18" fill="#fff"/>
+    <rect x="82" y="170" width="66" height="94" rx="8" fill="#f4f6fb" stroke="#d8e1ef"/>
+    <path d="M96 187h38M96 198h38M96 209h27M96 220h38" stroke="#9aaac1" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="94" y="233" width="42" height="21" rx="5" fill="#ff6b6b"/><text x="115" y="247.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="white">PDF</text>
+    <text x="154" y="198" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1e293b">Research paper</text><text x="154" y="230" font-family="Arial,sans-serif" font-size="12.5" fill="#64748b">Single file or</text><text x="154" y="247" font-family="Arial,sans-serif" font-size="12.5" fill="#64748b">whole collection</text>
+  </g>
+  <path d="M317 222h70" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/><path d="M377 211l13 11-13 11" fill="none" stroke="#64a5ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)"><rect x="407" y="145" width="235" height="156" rx="18" fill="#122b43" stroke="#3a6689"/>
+    <circle cx="524" cy="205" r="39" fill="#203f5d" stroke="#56c6b0" stroke-width="2"/><text x="524" y="211" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">AI</text>
+    <text x="524" y="263" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">MinerU engine</text><text x="524" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#b4cce0">Layout · text · figures · tables</text>
+  </g>
+  <path d="M666 222h70" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/><path d="M726 211l13 11-13 11" fill="none" stroke="#64a5ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)"><rect x="758" y="145" width="385" height="156" rx="18" fill="#fff"/>
+    <g transform="translate(784 170)"><rect width="67" height="84" rx="8" fill="#e8f5f2" stroke="#b6ded6"/><text x="33" y="27" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#157a68">.MD</text><path d="M13 42h41M13 52h41M13 62h29" stroke="#4b9d8b" stroke-width="3" stroke-linecap="round"/></g>
+    <g transform="translate(870 170)"><rect width="67" height="84" rx="8" fill="#eaf1ff" stroke="#c4d6ff"/><rect x="11" y="13" width="45" height="32" rx="4" fill="#8bb4ff"/><path d="M14 40l14-15 10 9 8-7 10 13" fill="none" stroke="#386fcb" stroke-width="2"/><path d="M13 56h41M13 65h35" stroke="#7396d6" stroke-width="3" stroke-linecap="round"/></g>
+    <g transform="translate(956 170)"><rect width="67" height="84" rx="8" fill="#f2edff" stroke="#d6c8ff"/><text x="33" y="26" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#7353bb">JSON</text><path d="M16 42h35M16 52h25M16 62h35" stroke="#987bd4" stroke-width="3" stroke-linecap="round"/></g>
+    <g transform="translate(1042 170)"><rect width="67" height="84" rx="8" fill="#fff3e4" stroke="#ffdbad"/><text x="33" y="26" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#bd7625">REPORT</text><path d="M15 48h37M15 58h28M15 68h37" stroke="#d99c52" stroke-width="3" stroke-linecap="round"/></g>
+    <text x="950" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#24364d">Markdown · assets · metadata · reports</text>
+  </g>
+  <text x="600" y="336" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#9db5d0">Runs locally · Batch-friendly · GPU or CPU</text>
+</svg>

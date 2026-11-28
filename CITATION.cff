@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Scientific Document Intelligence"
+authors:
+  - family-names: Rezaei
+    given-names: Hossein
+version: 0.1.0
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/HosseinRezaei951/scientific-document-intelligence"

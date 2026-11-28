@@ -1,0 +1,27 @@
+# Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# User data and generated artifacts
+input/
+*.pdf
+models/
+output/
+logs/
+temp/
+*.log
+
+# MinerU runtime configuration artifacts
+config/*.lock
+config/*.onnx-selection.lock
+config/*.onnx-calibration.json
+
+# Local secrets and editor state
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

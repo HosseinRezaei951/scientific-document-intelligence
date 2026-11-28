@@ -1,0 +1,8 @@
+model:
+  source: auto
+  base_dir: ${MINERU_HOME:-models}/models
+  small_backend: onnx
+  onnx_device: auto
+  vlm:
+    engine: llama-cpp
+    max_concurrency: 1

@@ -1,0 +1,6 @@
+mineru:
+  tier: standard
+
+processing:
+  recursive: false
+  skip_existing: true
