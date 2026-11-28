@@ -42,11 +42,14 @@ These examples compare tightly cropped source-paper regions with corresponding o
 ### Extracted equation
 
 $$
-\overline{\boldsymbol{A}} = \exp(\Delta\boldsymbol{A}) \qquad
-\overline{\boldsymbol{B}} = (\Delta\boldsymbol{A})^{-1}
-(\exp(\Delta\boldsymbol{A}) - \boldsymbol{I})\cdot\Delta\boldsymbol{B}
-\tag{4}
+\begin{aligned}
+\overline{\boldsymbol{A}} &= \exp(\Delta\boldsymbol{A}) \\
+\overline{\boldsymbol{B}} &= (\Delta\boldsymbol{A})^{-1} \\
+&\quad \left(\exp(\Delta\boldsymbol{A}) - \boldsymbol{I}\right)\cdot\Delta\boldsymbol{B}
+\end{aligned}
 $$
+
+<div align="right">(4)</div>
 
 ## Complete extracted output
 
