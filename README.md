@@ -82,6 +82,17 @@ output/
 
 The Markdown file contains the extracted document and references to its local figures. Metadata fields depend on what is available in the original PDF and what MinerU extracts; they are not guaranteed to be complete or correct. Table and equation counts in the report are estimates.
 
+### Preview a sample
+
+The repository includes a small, **fictional, hand-authored example** so you can see the Markdown, image reference, metadata, and report format without downloading a paper. It is illustrative—not a real MinerU extraction or an accuracy benchmark.
+
+![Illustrative extracted figure](examples/demo-output/assets/workflow.svg)
+
+- [Open the sample Markdown](examples/demo-output/demo-paper.md)
+- [View sample metadata](examples/demo-output/metadata.json)
+- [View sample extraction report](examples/demo-output/extraction_report.json)
+- [Browse the complete sample output folder](examples/demo-output/)
+
 <details>
 <summary>Example metadata</summary>
 
