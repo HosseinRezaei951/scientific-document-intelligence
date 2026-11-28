@@ -25,3 +25,6 @@ config/*.onnx-calibration.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# Private cross-session project handoff (keep local; do not publish)
+PROJECT_HANDOFF.md
