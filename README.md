@@ -67,7 +67,7 @@ Scientific papers are more than plain text. They contain multi-column layouts, e
 <a id="real-extraction-samples"></a>
 ## 🧾 Real extraction samples
 
-See **[one clean, cropped page-to-text comparison](examples/real-paper-page-comparisons.md)** showing the original paragraph from a scientific paper beside the text extracted from that exact region. The crop is taken from the source page rather than showing a full, cluttered page.
+See the **[real extraction examples](examples/real-paper-page-comparisons.md)** for cropped paragraph, table, and equation comparisons from the same paper, alongside the corresponding MinerU output. The **[complete Mamba v2 extraction](examples/mamba-v2/)** is also included: full Markdown and all extracted image assets, with sanitized metadata and an extraction report.
 
 ---
 

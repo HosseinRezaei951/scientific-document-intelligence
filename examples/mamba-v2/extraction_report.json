@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "pages_processed": 36,
+  "figures_and_images_extracted": 46,
+  "tables_detected": 24,
+  "equations_detected": 13,
+  "processing_seconds": 40.031,
+  "parsing_tier": "standard",
+  "warnings": [],
+  "extraction_tool": "MinerU 4.2.3",
+  "gpu_available": true,
+  "gpu_inference_verified": true
+}

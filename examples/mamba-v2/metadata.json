@@ -1,0 +1,18 @@
+{
+  "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+  "authors": [
+    "Albert Gu",
+    "Tri Dao"
+  ],
+  "publication_year": 2023,
+  "arxiv": "2312.00752v2",
+  "source_url": "https://arxiv.org/abs/2312.00752v2",
+  "license": "CC BY 4.0",
+  "source_sha256": "adf70ed1803c85b1899dec3e21f3af0b124411439e8654b840ea65f7b9f52b2e",
+  "source_size_bytes": 1168615,
+  "page_count": 36,
+  "extraction_tool": "MinerU",
+  "extraction_version": "4.2.3",
+  "parsing_tier": "standard",
+  "processing_date": "2026-11-28T16:38:49.940875+00:00"
+}
