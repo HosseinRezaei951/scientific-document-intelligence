@@ -1,9 +1,0 @@
-{
-  "status": "example",
-  "source_file": "demo-paper.pdf (not included)",
-  "processing_time_seconds": null,
-  "images_extracted": 1,
-  "tables_detected_estimate": 1,
-  "equations_detected_estimate": 1,
-  "notes": "Illustrative files created by hand to demonstrate the output format; not an actual extraction run."
-}
